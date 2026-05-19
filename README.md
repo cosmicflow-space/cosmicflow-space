@@ -4,6 +4,14 @@
 
 We build software that runs on your machine, respects your data, and never asks "is it OK if we send this to our servers?"
 
+<p align="center">
+  <a href="https://github.com/cosmicflow-space/mnemos">
+    <img src="https://raw.githubusercontent.com/cosmicflow-space/mnemos/main/docs/screenshots/04-chat.png" alt="Mnemos — personal RAG with file citations" width="800"/>
+  </a>
+  <br/>
+  <sub><em>Mnemos: ask a question across your own folder, get a grounded answer with citations</em></sub>
+</p>
+
 ---
 
 ## Featured project
